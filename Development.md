@@ -39,6 +39,11 @@ server-app:bootRun -Dspring.active.profile=dev
 7. Select the "Application Dev" configuration in the dropdown. 
 8. Run it with the Run/Debug button
 
+### Configuration
+To configure Tolgee, create an empty file `backend/app/src/main/resources/application-dev.yaml`. In this file, you can override default configuration properties. You can check `application-e2e.yaml` for inspiration. To learn more about externalized configuration in Spring boot, read [the docs](https://docs.spring.io/spring-boot/docs/2.1.8.RELEASE/reference/html/boot-features-external-config.html).
+
+Since we set the active profile to `dev`, Spring uses the application-dev.yaml configuration file.
+
 ## Running the Frontend
 
 ### Prerequisites 
@@ -117,8 +122,7 @@ You can also do this by running the application with the E2e profile using Idea 
 
 **These 4 tasks have to run at the same time**
 
-
-When you are done, you can stop docker by running
+When you are done, you can stop docker by running:
 ```
 ./gradlew stopDockerE2e
 ```
