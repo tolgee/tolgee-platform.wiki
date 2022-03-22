@@ -9,14 +9,14 @@ The backend is written in Kotlin and Spring Boot. To run it, you will need:
 
 ### 1. Clone this repo
 ```
-./gradlew server-app:bootRun -Dspring.active.profile=dev
+git clone git@github.com:tolgee/tolgee-platform.git
 ```
 
 ### 2. Run it
 You can use
 #### 2a. Running with Gradle:
 ```
-server-app:bootRun -Dspring.active.profile=dev
+./gradlew server-app:bootRun -Dspring.active.profile=dev
 ```
 #### 2b. Running with Idea CE (free and open-source)
 1. Open the root dir in Idea CE
