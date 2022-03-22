@@ -39,7 +39,7 @@ server-app:bootRun -Dspring.active.profile=dev
 7. Select the "Application Dev" configuration in the dropdown. 
 8. Run it with Run/Debug button
 
-## Running the frontend
+## Running the Frontend
 
 ### Prerequisites 
 - node.js v14 or newer
@@ -77,12 +77,23 @@ Or you can select any integration test the code and run it via Idea CE or Idea U
 ### E2E testing
 Running E2E tests can be a bit more complicated.
 
-To just run it, you can execute `runE2e` Gradle task.
+#### Dependency installation
+
+To just run it, you can execute `runE2e` Gradle task. This commands installs all dependencies and installs everything.
 ```
 ./gradlew runE2e
 ```
 
+1. Instal npm packages in `e2e` dir
+```
+cd e2e
+npm install
+```
+2. Install npm packages in `webapp` dir
+
+
 However, when developing you would probably also want to modify the frontend code or debug the backend. To do so, you have to run 4 different tasks at the same time.
+
 1. Run the web app with E2e settings
 ```
 ./gradlew runWebAppNpmStartE2eDev
@@ -93,6 +104,21 @@ However, when developing you would probably also want to modify the frontend cod
 ./gradlew runDockerE2eDev
 ```
 
-To be continued...
+3. Run the backend with `e2e` profile
+```
+./gradlew server-app:bootRun --args='--spring.profiles.active=e2e'
+```
+You can also do this by running the application with E2e profile using Idea CE or Ultimate. Then you will be also able to debug the backend, while running the tests, which can be pretty useful.
 
-3. Run 
+4. Run the cypress 
+```
+./gradlew openE2eDev
+```
+
+**These 4 tasks have to run at the same time**
+
+
+When you are done, you can stop docker by running
+```
+./gradlew stopDockerE2e
+```
