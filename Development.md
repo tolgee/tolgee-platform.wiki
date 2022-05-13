@@ -14,7 +14,7 @@ git clone git@github.com:tolgee/tolgee-platform.git
 
 ### 2. Run it
 You can use
-#### 2a. Running with Gradle:
+#### 2a. Running with Gradle
 ```
 ./gradlew server-app:bootRun -Dspring.active.profile=dev
 ```
