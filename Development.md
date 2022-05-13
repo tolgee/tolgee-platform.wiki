@@ -25,7 +25,7 @@ You can use
 4. Select `Gradle`
 5. Set run command to 
 ```
-server-app:bootRun -Dspring.active.profile=dev
+server-app:bootRun --args='--spring.profiles.active=dev'
 ```
 6. Click the run/debug button in the top right corner with the newly created configuration
 
@@ -52,7 +52,7 @@ Since we set the active profile to `dev`, Spring uses the application-dev.yaml c
 ### How to run it
 1. go to webapp folder `cd webapp`
 2. Install npm packages "npm ci"
-3. Run it `npm run dev`
+3. Run it `npm run start`
 
 ## Static analysis
 For the frontend, there are npm tasks `prettier` and `eslint`, which you should run before every commit. Otherwise, the "Frontend static check" workflow will fail. You can also use prettier plugins for VS Code, Idea, or WebStorm.
