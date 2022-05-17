@@ -44,6 +44,15 @@ To configure Tolgee, create an empty file `backend/app/src/main/resources/applic
 
 Since we set the active profile to `dev`, Spring uses the application-dev.yaml configuration file.
 
+### Code style
+We use KtLint for Kotlin static analysis. There is a check in the pipeline for the code format.
+
+> Before pushing, please run 
+```
+./gradlew ktlintformat
+```
+Which formats the cod to match our settings.
+
 ## Running the Frontend
 
 ### Prerequisites 
