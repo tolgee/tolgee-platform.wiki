@@ -16,7 +16,7 @@ git clone git@github.com:tolgee/tolgee-platform.git
 You can use
 #### 2a. Running with Gradle
 ```
-./gradlew server-app:bootRun -Dspring.active.profile=dev
+./gradlew server-app:bootRun --args='--spring.profiles.active=dev'
 ```
 #### 2b. Running with Idea CE (free and open-source)
 1. Open the root dir in Idea CE
