@@ -47,7 +47,7 @@ Since we set the active profile to `dev`, Spring uses the application-dev.yaml c
 ## Running the Frontend
 
 ### Prerequisites 
-- node.js v14 or newer
+- node.js v18 or newer
 
 ### How to run it
 1. go to webapp folder `cd webapp`
