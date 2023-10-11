@@ -2,7 +2,7 @@
 
 ### Prerequisites
 The backend is written in Kotlin and Spring Boot. To run it, you will need:
-- Java 11
+- Java 17
 - Docker
 
 ### How to run the backend
