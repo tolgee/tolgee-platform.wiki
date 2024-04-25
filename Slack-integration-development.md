@@ -37,9 +37,11 @@ To make the Tolgee platform work with multiple workspaces, you have to set up th
             domain: tolgee-frontend-<name>.ngrok.dev
         ```
         It requires a paid ngrok plan, but there are other ways around it.
+
       3. Setup redirect URL in **OAuth & Permissions** section of the Slack app dashboard. Set it to the public frontend URL `https://tolgee-frontend-<name>.ngrok.dev`
       4. In **Event Subscriptions** of the Slack app dashboard, set a `Request URL` to backend path `/v2/public/slack/on-bot-event` e.g. `https://tolgee-backend-<your name>.ngrok.dev/v2/public/slack/on-bot-event`. To complete this step, your backend has to be running so Slack can verify the configuration.
       5. Also, in the **Event Subscriptions** of the Slack app dashboard add `app_uninstalled` event in `Subscribe to bot events`.
+
 4. In `Slash commands` page of the Slack app dashboard, add new slash command with these values
    ```
    Command: /tolgee
