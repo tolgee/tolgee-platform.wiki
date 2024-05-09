@@ -53,8 +53,7 @@ Tolgee uses Liquibase to handle the database migration. The migrations are run o
 #### Troubleshooting updating the changelog
 1. If you **misspell** the command and run `diffChangelog`, it will find the command, but it would fail, since liquibase changed the command name in the past. We have enhanced the `diffChangeLog` (with capital L) command, so you have to run that.
 
-2. Sometimes, Gradle cannot find a `docker` command to start the database instance to run the changelog against. This happens due to some issue with setting the paths for gradle daemon. Running the command without daemon, fixes the issue. `./gradlew diffChangeLog --no-daemon`
-
+2. Sometimes, Gradle cannot find a `docker` command to start the database instance to generate the changelog against. This happens due to some issue with setting the paths for Gradle daemon. Running the command without daemon fixes the issue. `./gradlew diffChangeLog --no-daemon`
 
 ## Running the Frontend
 
