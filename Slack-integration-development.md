@@ -49,5 +49,5 @@ To make the Tolgee platform work with multiple workspaces, you have to set up th
    Short Description: Executes tolgee commands
    Usage Hint: [command]
    ```
-5. In the `Interactivity & Shortcuts` set Interactivity request url to `/v2/public/slack/on-event` backend endpoint. E.g., `https://tolgee-backend-<name>.ngrok.dev/v2/public/slack`>
+5. In the `Interactivity & Shortcuts` set Interactivity request url to `/v2/public/slack/on-event` backend endpoint. E.g., `https://tolgee-backend-<name>.ngrok.dev/v2/public/slack/on-event`>
 6. 🚀 You're done!
